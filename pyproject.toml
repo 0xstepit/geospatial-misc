@@ -1,0 +1,21 @@
+[project]
+name = "geospatial-misc"
+version = "0.1.0"
+description = "A collection of notebooks useful to understand geospatial analysis"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "dask[complete]>=2026.7.1",
+  "dotenv>=0.9.9",
+  "duckdb>=1.5.5",
+  "geopandas>=1.1.4",
+  "jupyterlab>=4.6.2",
+  "jupytext>=1.19.5",
+  "matplotlib>=3.11.1",
+  "pystac>=1.15.2",
+  "pytz>=2026.3.post1",
+  "rioxarray>=0.23.0",
+]
+
+[tool.jupytext]
+formats = "ipynb,py:percent"
